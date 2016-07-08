@@ -12,4 +12,4 @@ print("hello world")
 * item1
 * item2
 
-[Baidu](www.baidu.com)
+[Baidu](http://www.baidu.com)
